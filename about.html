@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Ronneil Sularte — IT student, web developer, and tech enthusiast." />
+  <title>About Me | Ronneil Sularte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Poppins:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header role="banner">
+    <div class="header-inner">
+      <img src="nyek.jpg" alt="Profile Photo" class="header-avatar" />
+      <h1>Ronneil <span class="accent">Sularte</span></h1>
+      <p class="subtitle">Bachelor of Science in Information Technology</p>
+      <div class="header-badges">
+        <span class="header-badge">💻 IT Student</span>
+        <span class="header-badge">🌐 Web Developer</span>
+        <span class="header-badge">📍 Manila, PH</span>
+      </div>
+      <a href="index.html#contact" class="header-cta">Get In Touch →</a>
+    </div>
+  </header>
+
+  <nav role="navigation" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About Me</a></li>
+      <li><a href="index.html#hobbies">Hobbies</a></li>
+      <li><a href="index.html#websites">Favorite Websites</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="profile">
+      <h2>👤 Who I Am</h2>
+      <div class="about-content">
+        <img src="nyek.jpg" alt="Profile Photo" />
+        <p>
+          Hi! I'm <strong>Ronneil Sularte</strong>, a passionate IT student based in Manila, Philippines.
+          I love building web applications, exploring emerging technologies, and solving real-world problems
+          through code. I'm always eager to learn and grow as a developer.
+        </p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>🎓 Education</h2>
+      <ul class="edu-list">
+        <li>
+          <span class="edu-year">2022 – Present</span>
+          <span class="edu-degree">BS Information Technology</span>
+          <span class="edu-school">Current University</span>
+        </li>
+        <li>
+          <span class="edu-year">2020 – 2022</span>
+          <span class="edu-degree">Senior High School — ICT Strand</span>
+          <span class="edu-school">Previous School</span>
+        </li>
+      </ul>
+    </section>
+
+    <div class="two-col">
+
+      <section id="skills">
+        <h2>🛠️ Skills</h2>
+        <ul class="skills-list">
+          <li class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">HTML &amp; CSS</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Responsive Design</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Git &amp; GitHub</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Python</span>
+              <span class="skill-pct">60%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="60"></div></div>
+          </li>
+          <li class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Problem Solving</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="goals">
+        <h2>🎯 Goals</h2>
+        <ul class="goals-list">
+          <li>🚀 Build full-stack web apps</li>
+          <li>☁️ Learn cloud computing (AWS)</li>
+          <li>📱 Explore mobile development</li>
+          <li>🤝 Contribute to open source</li>
+          <li>💼 Land a dev internship</li>
+        </ul>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2025 <span>Ronneil Sularte</span>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Animate skill bars when they enter the viewport
+    const fills = document.querySelectorAll('.skill-fill');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          el.style.width = el.dataset.width + '%';
+          observer.unobserve(el);
+        }
+      });
+    }, { threshold: 0.3 });
+    fills.forEach(f => observer.observe(f));
+  </script>
+
+</body>
+</html>
